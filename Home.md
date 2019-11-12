@@ -1,4 +1,4 @@
-# Xlab - k8s+gpu group Documentation
+# Xlab - k8s+gpu Group Documentation
 
 ## GPU Parallel Computing based on CUDA
 
@@ -6,7 +6,7 @@
 
 - 基于 NVIDIA Multi-GPU 技术的 CUDA 多 GPU 并行计算可行性及其原理探究
 
-## k8s Environment Configuration
+## K8s Environment Configuration
 
 - Kubernetes 介绍和基本架构
 
