@@ -1,5 +1,44 @@
 # 基于CUDA的并行矩阵乘法算法 (Tiled Matrix Multiplication)
 
+## CUDA 介绍
+
+CUDA 是建立在 NVIDIA 的 GPU 上的一个通用并行计算平台和编程模型，是在C语言基础上扩展的
+
+- **并行计算平台：** 指 GPU 并行计算，更确切地来说是指基于 CPU 与 GPU 的异构计算架构，因为 GPU 不是一个独立的运行平台，而是 CPU 的协作处理器，以下异构架构图展示了这一点。
+
+    <table><tr>
+        <td width="60%"><img src="https://pic3.zhimg.com/v2-df49a98a67c5b8ce55f1a9afcf21d982_r.jpg"/></td>
+        <td width="40%"><img src="https://user-images.githubusercontent.com/37530104/68645780-0a837300-0554-11ea-9d5d-1c10b459f725.png"/></td>
+    </tr></table>
+
+    使用这样的异构计算架构源于 CPU 和 GPU 的功能不同：
+
+    1. CPU 的特点：运算核心少，线程重而少，但可支持复杂的逻辑运算，适合控制密集型任务；
+    2. GPU 的特点：核心非常多，其线程轻量级，切换开销小，适合处理数据密集型计算；
+
+    所以为了使程序获得最佳的运行效果，就要充分利用 CPU 和 GPU 的优点，将两者结合在一起，这也正是 CUDA 的编程模型的所支持的。
+
+- **CUDA 编程模型：** 我们用 host 指代 CPU 及其内存，而用 device 指代 GPU 及其内存。CUDA 程序中会同时包含 host 代码和 device 代码，host 与 device 之间可以进行通信，这样它们之间可以进行数据拷贝。典型的 CUDA 程序的执行流程如下：
+
+    <table><tr>
+    	<td width="50%">
+            <ul>
+                <li>分配 host 内存，并进行数据初始化；</li>
+                <li>分配 device 内存，并从 host 将数据拷贝到 device 上；</li>
+                <li>调用 CUDA 的核函数在 device 上完成指定的运算；</li>
+                <li>将 device 上的运算结果拷贝到 host 上；</li>
+                <li>释放 device 和 host 上分配的内存</li>
+            </ul>
+        </td>
+        <td width="50%"><img src="https://user-images.githubusercontent.com/37530104/68646104-1b80b400-0555-11ea-80ba-6cbfa9b69279.png"/></td>
+    </tr></table>
+    
+- **内核部分：** 其中内核是最重要的部分之一，kernel 在 device 上执行时实际上是启动很多线程，一个 kernel 所启动的所有线程称为一个网格(grid)，同一个网格上的线程共享相同的全局内存空间，grid 是线程结构的第一层次，而网格又可以分为很多线程块(block)，一个线程块里面包含很多线程，这是第二个层次。线程两层组织结构如下图所示，其中 Grid 和 Block 的最高为三维，图示的均为2维（从下图中可以看出 kernel 的这种线程组织结构非常适合 vector, matrix 等运算）
+
+    <img src="https://user-images.githubusercontent.com/37530104/68646662-d3629100-0556-11ea-8924-5003ec807be6.png" width="350" align="middle"/>
+
+    kernel 所启动的 grid，其中的线程块会被分配到 SM 上（SM即 Streaming Multiprocessor，流式多处理器，它是 GPU 上的核心组件，SM可以并发地执行数百个线程，并发能力就取决于SM所拥有的资源数）一个线程块只能在一个 SM 上被调度。SM 一般可以调度多个线程块，这要看 SM 本身的能力。当一个线程块被分配到 sm 上，它将进一步划分为多个线程束( SM 上的基本执行单元)，每个线程束包含 32 个线程，这些线程会同时执行相同的指令，就实现了所谓的并行执行。
+
 ## 1 算法说明
 
 CUDA 并行计算框架广泛应用于神经网络、计算机视觉等领域，因为这些领域存在着大量的浮点数矩阵计算，其算法往往可并行性极强，运算量大，非常适合使用 GPU 计算。因此我们的研究也从矩阵乘法展开。
