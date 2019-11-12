@@ -5,4 +5,4 @@
 ### GPU Parallel Computing
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
 
-### K8s Environment Configuration
+### K8s Environment Config
