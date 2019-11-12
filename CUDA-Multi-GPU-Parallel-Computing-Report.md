@@ -1,5 +1,10 @@
 #  基于 NVIDIA Multi-GPU 技术的 CUDA 多 GPU 并行计算可行性及其原理探究
 
+- [基于 NVIDIA Multi-GPU 技术的 CUDA 多 GPU 并行计算可行性及其原理探究](#%e5%9f%ba%e4%ba%8e-nvidia-multi-gpu-%e6%8a%80%e6%9c%af%e7%9a%84-cuda-%e5%a4%9a-gpu-%e5%b9%b6%e8%a1%8c%e8%ae%a1%e7%ae%97%e5%8f%af%e8%a1%8c%e6%80%a7%e5%8f%8a%e5%85%b6%e5%8e%9f%e7%90%86%e6%8e%a2%e7%a9%b6)
+  - [分布式 GPU 加速运算基本原理](#%e5%88%86%e5%b8%83%e5%bc%8f-gpu-%e5%8a%a0%e9%80%9f%e8%bf%90%e7%ae%97%e5%9f%ba%e6%9c%ac%e5%8e%9f%e7%90%86)
+  - [CUDA 多 GPU 并行可行性分析](#cuda-%e5%a4%9a-gpu-%e5%b9%b6%e8%a1%8c%e5%8f%af%e8%a1%8c%e6%80%a7%e5%88%86%e6%9e%90)
+  - [cublasXt API of cuBLAS （CUDA6.0 后支持）](#cublasxt-api-of-cublas-cuda60-%e5%90%8e%e6%94%af%e6%8c%81)
+
 ## 分布式 GPU 加速运算基本原理
 
 - GPU 加速集群，使用多个计算节点（即多节点多设备）
