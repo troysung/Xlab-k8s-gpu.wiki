@@ -10,3 +10,5 @@
 
 - Kubernetes 介绍和基本架构：[Introduction to Kubernetes](https://github.com/1751200/Xlab-k8s-gpu/wiki/Introduction-to-Kubernetes)
 
+- kubectl 命令行工具用法详解：[kubectl CLI](https://github.com/1751200/Xlab-k8s-gpu/wiki/kubectl-CLI-—-Kubernetes)
+
