@@ -9,3 +9,4 @@
 ### K8s Environment Config
 
 - [Introduction to K8s](https://github.com/1751200/Xlab-k8s-gpu/wiki/Introduction-to-Kubernetes)
+- [kubectl CLI](https://github.com/1751200/Xlab-k8s-gpu/wiki/kubectl-CLI-—-Kubernetes)
