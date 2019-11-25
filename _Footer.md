@@ -4,6 +4,12 @@ Submission for Software Engineering Course, Fall 2019
 
 School of Software Engineering, Tongji University, Shanghai.
 
-<img width="200" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/ruanyuan.png" />
+<p>
+<img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/ruanyuan.png" />
+School of Software Engineering, Tongji University
+</p>
 
-<img width="200" align="middle" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/tumu.png"/>
+<p>
+<img width="200" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/tumu.png"/>
+School of Civil Engineering, Tongji University
+</p>
