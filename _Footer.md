@@ -1,4 +1,4 @@
-<img align="right" width="200" src="https://user-images.githubusercontent.com/37530104/69402517-0402b180-0d33-11ea-8809-b89adf8ffd76.png"/>
+<img align="right" width="150" src="https://user-images.githubusercontent.com/37530104/69402517-0402b180-0d33-11ea-8809-b89adf8ffd76.png"/>
 
 Submission for Software Engineering Course, Fall 2019
 
