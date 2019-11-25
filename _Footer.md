@@ -2,7 +2,7 @@
 
 Submission for Software Engineering Course, Fall 2019
 
-It is a collaborative, interdisciplinary program drawing on expertise from School of Software Engineering and College of Civil Engineering, Tongji University.
+It is a collaborative, interdisciplinary program drawing on expertise from School of Software Engineering & College of Civil Engineering, Tongji University.
 
 <img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/ruanyuan.png" />
 <img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/tumu.png"/>
