@@ -1,5 +1,9 @@
 # Xlab - k8s+gpu Group Documentation
 
+## Issues about Software Engineering
+
+- 面向科研领域的软件工程项目管理: [Software Engineering Project Management for Scientific Research](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
+
 ## GPU Parallel Computing based on CUDA
 
 - 基于CUDA的并行矩阵乘法算法: [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
