@@ -1,5 +1,3 @@
-# Xlab - k8s+gpu Group Documentation
-
 ## Issues about Software Engineering
 
 - 面向科研领域的软件工程项目管理: [Software Engineering Project Management](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
