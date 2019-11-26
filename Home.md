@@ -1,4 +1,4 @@
-## Accelerative Algorithm of Large Sparse Linear Algebraic Equations
+## Accelerative Algorithm of Large Sparse Linear Equations
 
 ### Issues about Software Engineering
 
