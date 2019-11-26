@@ -1,6 +1,6 @@
 ## Xlab-k8s-gpu
 
-[Home](https://github.com/1751200/Xlab-k8s-gpu/wiki)
+[Home](https://github.com/1751200/Xlab-k8s-gpu/wiki/Algorithm-of-Large-Sparse-Linear-Algebraic-Equations)
 
 ## Software Engineering
 
