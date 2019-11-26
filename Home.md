@@ -1,4 +1,4 @@
-# Xlab - Algorithm of Large Sparse Linear Algebraic Equations
+# Algorithm of Large Sparse Linear Algebraic Equations
 
 ## Issues about Software Engineering
 
