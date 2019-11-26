@@ -2,6 +2,10 @@
 
 [Home](https://github.com/1751200/Xlab-k8s-gpu/wiki)
 
+## Software Engineering
+
+- [Software Project Management](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
+
 ### GPU Parallel Computing
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
 - [Multi-GPU Report](https://github.com/1751200/Xlab-k8s-gpu/wiki/CUDA-Multi-GPU-Parallel-Computing-Report)
