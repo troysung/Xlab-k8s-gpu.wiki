@@ -1,6 +1,6 @@
 <img align="right" width="180" src="https://user-images.githubusercontent.com/37530104/69402517-0402b180-0d33-11ea-8809-b89adf8ffd76.png"/>
 
-Submission for Software Engineering Course, Fall 2019
+Submission for Software Engineering Course, Fall 2019.
 
 It is a collaborative, interdisciplinary program drawing on expertise from School of Software Engineering & College of Civil Engineering, Tongji University.
 
