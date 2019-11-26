@@ -26,6 +26,10 @@
 
 ### 2 软件开发流程管理
 
+**项目流程甘特图：**
+
+![Gantt](https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/Gantt.jpg)
+
 #### 2.1 确定软件开发模型——演化模型+快速原型法
 
 瀑布模型不适合本项目不断需求变更和迭代的场景，而增量模型、快速应用开发 (RAD) 模型等功能驱动型模型又要求能将系统划分为多个拥有独立功能的子模块，因此也不适合本项目。
@@ -38,11 +42,28 @@
 >
 > It is better for software products that have their feature sets redefined during development because of user feedback and other factors. The Evolutionary development model divides the development cycle into smaller, incremental waterfall models in which users are able to get access to the product at the end of each cycle.
 
-<img width="500" align="middle" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/EvolutionalModel.png" />
+**演化模型** (Evolutionary Model) 是软件开发生命周期中的一种结合了**迭代模型**和**增量模型**的软件工程模型。在演化模型的开发方法中，整个开发工作被组织为一系列的短小的、固定长度（如3周）的小项目，被称为一系列的迭代。每一次**迭代**都包括了需求分析、设计、实现与测试。采用这种方法，开发工作可以在需求被完整地确定之前启动。采用演化模型的开发过程，实际上就是**从初始的原型逐步演化成最终软件产品的过程**。演化模型特别适用于对软件需求缺乏准确认识的情况。
+
+演化模型特别适合于那些在开发过程中由于用户反馈和其他因素而重新定义了其特性集的软件产品。演化开发模型将开发周期划分为更小的、增量的瀑布模型，用户可以在每个周期结束时得到一个原型（产品）。
+
+用户在下一个周期的计划阶段对产品提供反馈，开发团队通常通过更改产品、计划或过程来作出响应。因此，软件产品是随着时间而不断发展的。
+
+大多模型的缺点是从项目开始到解决方案交付的时间非常长。演化模型通过快速分析构造软件的第一个初始可运行版本，然后不断地更新这个原型最终获得产品，从而有效地缩短了解决方案的交付时间。
+
+<!--
+<img width="700" align="middle" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/EvolutionaryModel.png" />
+-->
+
+![Evolutionary Model](https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/EvolutionaryModel.png)
 
 ##### 2.1.2 快速原型 Rapid Prototyping
 
 > **Rapid prototyping** has become a popular technique used in defining system- and software-level functional requirements for interactive information systems. This is due primarily to the desire of software developers to **adequately define and validate user requirements early** in the software lifecycle, when changes can be made economically.
+
+快速原型模型需要迅速建造一个可以运行的软件原型，以便理解和澄清问题，使开发人员与用户达成共识，最终在确定的客户需求基础上开发客户满意的软件产品。
+
+快速原型模型允许在需求分析阶段对软件的需求进行初步而非完全的分析和定义，快速设计开发出软件系统的原型，该原型向用户展示待开发软件的全部或部分功能和性能；用户对该原型进行测试评定，给出具体改进意见以丰富细化软件需求；开发人员据此对软件进行修改完善，直至用户满意认可之后，进行软件的完整实现及测试、维护。
+
 
 > if a designer has sufficiently rapid feedback from what happens when a user uses a program, there is no need to know anything about the human.
 
