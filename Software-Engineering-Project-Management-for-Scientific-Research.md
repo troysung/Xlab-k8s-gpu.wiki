@@ -96,3 +96,9 @@ Newell, A. and Card, S.K.(1985) The prospects for psychological science in human
 1. **项目托管平台 GitHub**。通过 **GitHub** 对项目的代码进行托管，并使用 **GitHub Wiki** 进行文档管理。
 2. **跨平台编译工具 CMake**。通过 **CMake** 项目构建工具，能够在不同的操作系统和平台下，通过简单的指令编译和运行这个程序。并且 **Cmake** 可以组织和管理项目代码，使项目代码层次结构清晰易读，这对以后的维护工作大有裨益。
 3. **排版系统 LaTeX**。**LaTeX** 是一种基于 ΤΕΧ 的排版系统，非常适合于大型论文排版和数学公式输入，生成高印刷质量的科技和数学类文档。同时可以通过 **Overleaf**、**Verbosus**、**ScribTeX** 等在线 LaTeX 编辑器进行多人协作。
+4. **开源 UML 建模工具 StarUML**。**StarUML** 是一种生成类图和其他类型的UML图表的工具，它支持 UML2.0 定义的大多数图，能够生成较为规范、专业的 UML 图表。
+5. **在线编辑、实时协作作图平台 ProcessOn**。 **ProcessOn**可以支持更多类型的图（流程图、思维导图、UI原型图、UML、网络拓扑图、组织结构图等），但是相对于 StartUML 来说稍微不够专业。
+
+
+
+
