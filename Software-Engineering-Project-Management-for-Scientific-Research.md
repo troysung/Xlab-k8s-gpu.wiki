@@ -28,7 +28,7 @@
 
 **项目流程甘特图：**
 
-![Gantt](https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/Gantt.jpg)
+![Gantt](https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/Gantt.jpg)
 
 #### 2.1 确定软件开发模型——演化模型+快速原型法
 
@@ -51,10 +51,10 @@
 大多模型的缺点是从项目开始到解决方案交付的时间非常长。演化模型通过快速分析构造软件的第一个初始可运行版本，然后不断地更新这个原型最终获得产品，从而有效地缩短了解决方案的交付时间。
 
 <!--
-<img width="700" align="middle" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/EvolutionaryModel.png" />
+<img width="700" align="middle" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/EvolutionaryModel.png" />
 -->
 
-![Evolutionary Model](https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/EvolutionaryModel.png)
+![Evolutionary Model](https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/EvolutionaryModel.png)
 
 ##### 2.1.2 快速原型 Rapid Prototyping
 
