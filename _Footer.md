@@ -4,12 +4,12 @@ Submission for Software Engineering Course, Fall 2019.
 
 It is a collaborative, interdisciplinary project drawing on expertise from School of Software Engineering & College of Civil Engineering, Tongji University.
 
-<img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/ruanyuan.png" />
-<img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/tumu.png"/>
+<img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/ruanyuan.png" />
+<img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/tumu.png"/>
 
 <!--
 <p>
-<img width="150" style="float: left;" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/resources/ruanyuan.png" />School of Software Engineering, Tongji University
+<img width="150" style="float: left;" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/image/ruanyuan.png" />School of Software Engineering, Tongji University
 </p>
 
 <p>
