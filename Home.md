@@ -16,7 +16,7 @@
 - 定常迭代法实验总结报告: [Stationary Iterative Method Report]()
 - 不定常迭代法实验总结报告: [Nonstationary Iterative Method Report]()
 
-### K8s Environment Configuration
+### Kubernetes Environment Configuration
 
 - Kubernetes 介绍和基本架构：[Introduction to Kubernetes](https://github.com/1751200/Xlab-k8s-gpu/wiki/Introduction-to-Kubernetes)
 
