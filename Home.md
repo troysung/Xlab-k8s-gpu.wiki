@@ -1,4 +1,4 @@
-## Accelerative Algorithm of Large Linear Equations
+# Accelerative Algorithms of Large Linear Equations
 
 ### Software Specification
 
