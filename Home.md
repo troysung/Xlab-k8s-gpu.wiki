@@ -3,7 +3,7 @@
 ### Software Specification
 
 - 面向科研领域的软件工程项目管理: [Software Engineering Project Management](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
-- 软件需求规约规约: [Software Requirements Specification Document]()
+- 软件需求规约: [Software Requirements Specification Document]()
 
 ### Research on Project Feasibility
 
