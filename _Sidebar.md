@@ -2,13 +2,18 @@
 
 [Home](https://github.com/1751200/Xlab-k8s-gpu/wiki)
 
-## Software Engineering
+## Software Specification
 
 - [Software Project Mgnt.](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
 
-### GPU Parallel Computing
+### Project Feasibility
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
 - [Multi-GPU Report](https://github.com/1751200/Xlab-k8s-gpu/wiki/CUDA-Multi-GPU-Parallel-Computing-Report)
+
+### Solution of Equations
+
+- [Stationary Iteration]()
+- [Nonstationary Iteration]()
 
 ### K8s Environment Config
 
