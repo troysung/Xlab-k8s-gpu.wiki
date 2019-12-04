@@ -2,7 +2,7 @@
 
 [Home](https://github.com/1751200/Xlab-k8s-gpu/wiki)
 
-## Software Specification
+### Software Specification
 
 - [Software Project Mgnt.](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
 
