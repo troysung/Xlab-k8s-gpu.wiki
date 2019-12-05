@@ -13,7 +13,7 @@
 
 ### Study on Solutions of Linear Systems
 
-- 定常迭代法实验总结报告: [Stationary Iterative Method Report]()
+- 定常迭代法实验总结报告: [Stationary Iterative Method Report](https://github.com/1751200/Xlab-k8s-gpu/wiki/Stationary-Iterative-Method-Report)
 - 不定常迭代法实验总结报告: [Nonstationary Iterative Method Report]()
 
 ### Kubernetes Environment Configuration
