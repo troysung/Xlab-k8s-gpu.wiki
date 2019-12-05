@@ -12,7 +12,7 @@
 
 ### Solution of Equations
 
-- [Stationary Iteration]()
+- [Stationary Iteration](https://github.com/1751200/Xlab-k8s-gpu/wiki/Stationary-Iterative-Method-Report)
 - [Nonstationary Iteration]()
 
 ### K8s Environment Config
