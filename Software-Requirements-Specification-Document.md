@@ -338,3 +338,451 @@ This target users of this project, which is a sub-topic of a scientific research
         </td>
     </tr>
 </table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 9.</b> Set Parameters Use Case</caption>
+    <tr>
+        <td>
+            <b>Use case 9: Set Parameters</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC9
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Set parameters such as matrix dimension, result precision and so on.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Set coefficient matrix dimension.</li>
+                <li>Set target precision.</li>
+                <li>Set relaxation parameter for SOR.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If matrix dimension is not integer or less than 0, the system will inform dimension error of the user.</li>
+                <li>If matrix dimension is less than 0, the system will inform dimension error of the user.</li>
+                <li>If relaxation parameter is smaller than 0 or larger than 2, the system will inform relaxation parameter error of the user.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> Parameters have been set.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 10.</b> Start Computation Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 10: Start Computation</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC10
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case allows users to click start button to start computation.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The user has filled in all required information about the equations.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>User clicks on the start button.</li>
+                <li>The parameters and matrix file would be upload to the server. </li>
+                <li>The back-end would call corresponding algorithm programs to solve. </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> The back-end would gain the result and return it to the web.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 11.</b> Read Matrix Data</caption>
+    <tr>
+        <td>
+            <b>Use case 11: Read Matrix Data</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC11
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Set parameters such as matrix dimension, result precision and so on.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized and matrix dimension has been set.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Get matrix dimension.</li>
+                <li>Read matrix data from txt file.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If matrix dimension doesn't match the real one, the system will inform dimension error of the user.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> Matrix is ready.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 12.</b> Execute Algorithms</caption>
+    <tr>
+        <td>
+            <b>Use case 12: Execute Algorithms</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC12
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Execute chosen algorithms and get results.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized. Coefficient matrix has been uploaded. All parameters have been set and met the requirements.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Initialize the solution of linear equations before the first interation.</li>
+                <li>Initialize the value of current error.</li>
+                <li>Set the upper limit for the number of iterations.</li>
+                <li>Execute Iteration until current error is less than pre-defined precision.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the process of iteration doesn't end while the number of iterations exceeds the upper limit, we assume that appointed iteration doesn't converge on these linear equations. The system will inform the user this non-convergent situation.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> Result with specified precision will be stored and waiting to be output.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 13.</b>  Output Result Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 13: Output Result</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC13
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> Background Program
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case shows how web gain the results.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The algorithm programs on the server have finished the iterations.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The algorithm programs save the solution into txt file.</li>
+                <li>The back-end detects that the solution file is generated and send message and the download link to the web. </li>
+                <li>The web shows the downloadable solution file list. </li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 16.</b> Execute SOR Iteration Use Case</caption>
+    <tr>
+        <td>
+            <b>Use case 16: Execute SOR Iteration</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC16
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Execute SOR Iteration until get results with specified precision.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized. Coefficient matrix has been uploaded. All parameters have been set and met the requirements of SOR.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Initialize the solution of linear equations before the first interation.</li>
+                <li>Initialize the value of current error.</li>
+                <li>Set the upper limit for the number of iterations.</li>
+                <li>Execute SOR Iteration until current error is less than pre-defined precision.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the process of iteration doesn't end while the number of iterations exceeds the upper limit, we assume that SOR Iteration doesn't converge on these linear equations. The system will inform the user this non-convergent situation.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> Result with specified precision will be stored and waiting to be output.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 17.</b> Execute Jacobi Iteration Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 17: Execute Jacobi Iteration</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC17
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> Web
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case shows how the back-end executes Jacobi Iteration.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The algorithm programs have got all the parameters and matrix.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The back-end receive the command to execute:
+                    <ol type="a">
+                        <li>Jacobi CPU Version :Variant 1a</li>
+                        <li>Jacobi GPU Version :Variant 1b</li>
+                    </ol>
+                </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1a:</b><br>
+             <ol>
+                <li>The program keep  sequentially iterating in cpu until the error reachs the precision requirements.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1b:</b><br>
+             <ol>
+                <li>The program would detect all the devices(GPU),and choose the best device to handle the problem.</li>
+                <li>The program would allocate memory for matrix and variables on GPU.</li>
+                <li>The program keep sequentially iterating in cpu , and compute the solution elements in parallel , until the error reachs the precision requirements.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the iterations reach the preset maximum value, the progarm would stop. </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> The solutions would be saved into txt file.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 18.</b> Execute Conjugate Gradient Iteration Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 18: Execute Conjugate Gradient Iteration</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC18
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> Web
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case shows how the back-end executes Conjugate Gradient Iteration.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The algorithm programs have got all the parameters and matrix.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The back-end receive the command to execute:
+                    <ol type="a">
+                        <li>Conjugate Gradient CPU Version :Variant 1a</li>
+                        <li>Conjugate Gradient GPU Version :Variant 1b</li>
+                    </ol>
+                </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1a:</b><br>
+             <ol>
+                <li>The program keep  sequentially iterating in cpu until the error reachs the precision requirements.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1b:</b><br>
+             <ol>
+                <li>The program would detect all the devices(GPU),and choose the best device to handle the problem.</li>
+                <li>The program would allocate memory for matrix and variables on GPU.</li>
+                <li>The program keep sequentially iterating in CPU , and compute the solution elements parallelly in GPU , until the error reachs the precision requirements.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the iterations reach the preset maximum value, the progarm would stop. </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> The solutions would be saved into txt file.
+        </td>
+    </tr>
+</table>
