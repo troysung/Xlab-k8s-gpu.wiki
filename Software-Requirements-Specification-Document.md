@@ -135,7 +135,7 @@ This target users of this project, which is a sub-topic of a scientific research
         <td>
             <b>Exceptions:</b><br>
             <ol>
-                <li>If some of the selected algorithms cannot be iterated to convergence, some of the statistical data on the two charts will be missing correspondingly.</li>
+                <li>If some of the selected algorithms cannot be iterated to convergence, some of the statistical data on the two charts will be missing accordingly.</li>
         </td>
     </tr>
 </table>
