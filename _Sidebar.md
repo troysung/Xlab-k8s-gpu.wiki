@@ -5,7 +5,7 @@
 ### Software Specification
 
 - [Software Project Mgnt.](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research)
-- [Software Specification](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
+- [Requirement Specification](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
 
 ### Project Feasibility
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
