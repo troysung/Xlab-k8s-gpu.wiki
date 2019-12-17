@@ -4,34 +4,34 @@
 
 ### Background
 
-本项目是 Xlab 与土木工程学院合作的关于有限元分析的线性方程组求解问题的研究和程序开发。
+This project focuses on the research and program development of solving linear equations from *FEA (Finite Element Analysis)* drawing on expertise from School of Software Engineering and College of Civil Engineering.
 
-有限元分析 (FEA, Finite Element Analysis) 利用数学近似的方法对真实物理系统（几何和载荷工况）进行模拟。利用简单而又相互作用的元素（即单元），就可以用有限数量的未知量去逼近无限未知量的真实系统。
+*FEA (Finite Element Analysis)* uses mathematical approximation to simulate real physical systems such as geometry and load conditions. With simple and interacting elements or units, a finite number of unknowns can be used to approximate an infinite unknowns in real system. 
 
-随着计算机技术的发展，计算机的存储量日益增大，计算速度也迅速提高，可是，需要求解的问题的规模也越来越大，对计算存储和速度的要求也越来越高。譬如，从桥梁结构力学有限元分析法和大气预测等问题中来的线性方程组的未知量有上亿个，甚至更多。而在土木工程领域，结构工程的混凝土静力分析、桥梁结构分析问题，岩土工程中的隧道开挖、岩石爆破、人工岛和进海路、大型储油罐沉降分析等问题，最终都可归结于有限元线性方程组的求解问题。因此，构造高效率的求解离散方程的方法是计算数学的重要内容。目前主要有直接求解法和迭代法两种方法。
+With the development of computer technology, the amount of computer storage is increasing, and the calculation speed is rapidly increasing. However, the scale of the problems to be solved is getting larger and larger, and the requirements for calculation storage and speed are becoming higher and higher. For example, there are hundreds of millions or more of unknown linear equations from problems such as finite element analysis of bridge structural mechanics and atmospheric prediction. In the field of Civil Engineering, the problems of concrete static analysis and bridge structure analysis of structural engineering, tunnel excavation in geotechnical engineering, rock blasting, artificial islands and access roads, and analysis of settlement of large oil storage tanks can all be concluded. Therefore, constructing efficient methods for solving discrete equations is an important part of computational mathematics for solving the finite element linear equations. At present, there are mainly two methods — direct solution method and iterative method. 
 
-针对大型矩阵的求解问题，直接求解法需要很大的内存空间，计算量也非常大，通常需要几天甚至几个月。因此在实际应用中，迭代法是目前求解大规模线性方程组的主要方法，它能够充分利用系数矩阵的性质，占用内存少、运算方便、计算程序也较为简单。在线性方程组的基本迭代解法中，我们主要研究各类基本迭代方法如何建立迭代格式、迭代的收敛条件、误差估计和收敛速度等问题。
+For large matrices, the direct solution method requires a large amount of memory, and the amount of calculation is also very large. It usually takes several days or even months. Therefore, in practical applications, the iterative method is currently the main method for solving large-scale linear equations. It can make full use of the properties of the coefficient matrix including less memory occupation, easy calculation and simple program. In the basic iterative solution of linear equations, we mainly study how various basic iterative methods establish iterative schemes, prove iterative convergence conditions, adopt error estimates, and evaluate convergence speed.
 
-为了提高计算效率，缩短计算时间，我们在项目中还尝试了使用 NVIDIA® 推出的通用并行计算架构平台 CUDA™ (Compute Unified Device Architecture)，使用 GPU 并行计算的思路来加速线性方程组求解算法；针对进一步使用硬件加速算法，我们探讨了 GPU 加速部署在 Kubernetes 的可行性，实现将 GPU 运算服务隔离，并对多 GPU 任务自动负载均衡。
+In order to improve the calculation efficiency and shorten the calculation time, we also tried to use *CUDA* ™ (Compute Unified Device Architecture), a universal parallel computing architecture platform launched by NVIDIA®, to accelerate the solving of linear equations by using the idea of GPU parallel computing. For the further use of hardware acceleration algorithms, we explored the feasibility of GPU-accelerated deployment in *Kubernetes* to isolate GPU computing services and automatically load balance multi-GPU tasks. 
 
 ### Purpose
 
-研究调查多种线性矩阵迭代解法的程序效率、GPU 并行加速思路、收敛条件等，在上述调研的基础上提供简单、易用、可扩展的各个算法的程序接口，并分析各种算法在不同精度要求和矩阵大小下的运行效率。对于雅可比法和共轭梯度法，使用 CUDA 平台对上述算法进行加速，分析加速效率。最后，运用上述程序接口，编写一个简单的前端展示页面，读取用户上传的矩阵文件，选定相应参数进行计算，并在展示界面展示各算法运行效率分析的图表。
+The purpose of the program is to study and investigate the program efficiency of multiple linear matrix iterative solutions, GPU parallel acceleration ideas, convergence conditions, etc. Based on the above survey, it is expected to provide simple, easy-to-use, and scalable program interfaces for various algorithms, and analyze the various algorithms at different accuracy requirements and operating efficiency at matrix size. For *Jacobi Method* and *Conjugate Gradient Method*, the *CUDA* platform is used to accelerate the above algorithms and analyze the acceleration efficiency. Finally, using these program interfaces, the system is expected to be capable of writing a simple front-end display page, reading the matrix file uploaded by the user, selecting the corresponding parameters for calculation, and displaying the graphs of the efficiency analysis of each algorithm on the display interface. 
 
-综上所述，本项目的目标是科研和开发并重，即既有科研流程中的发现问题、分析问题、预设方案、研究探索、得出结论这样五个阶段，也有软件工程课程的分析方法，包括软件需求分析和建模、软件概要设计和详细设计的过程。在开发过程中，我们遵循软件开发的流程和原则，使用过程模型来解决软件过程中的混乱，在各个阶段实现了软件的需求定义与分析、设计、实现、测试、交付和维护。
+In summary, the goal of this project is to place equal emphasis on scientific research and development. General five stages in the scientific research process discovery, analysis, presupposition, research and exploration, and conclusion are included, and so do some methods in software engineering including requirements analysis and modeling, architectural design and detailed design. In the development process, we follow the software development process and principles, employ the process model to solve the chaos in the software process, and implement the software requirement definition and analysis, design, implementation, testing, delivery and maintenance at all stages.
 
 ### Target Users
 
-本项目作为一个科研课题的子课题，目标用户主要是土木工程学院的老师（即项目负责人）；在产品最终交付后，用户可以是土木工程专业的学生，以及一切有线性方程组求解需求的工程人员和学生。
+This target users of this project, which is a sub-topic of a scientific research topic, are mainly teachers from the College of Civil Engineering (that is, the project leader); after the final delivery of the product, the user can be a student of civil engineering majors, and all those engineers and students who have linear equations to solve.
 
 ### Boundary of the Project
 
-- 本项目只涉及线性方程组的迭代解法，而不涉及线性方程组的直接解法；
-- 本项目只提供了线性方程组求解算子 (linear solver) 的程序接口，而不提供 LAPACK 线性计算库中其它算子如最小二乘法 (least-square solver) 、特征值求解 (eigenvalue solver) 及矩阵分解 (factorization solver) 等算子的程序接口。
-- 本项目既有对稠密线性方程组的求解，也有对稀疏线性方程组的求解，对于稀疏线性方程组的求解只提供了共轭梯度解法的程序接口；
-- 所有迭代算法都有收敛条件（通常要求系数矩阵 A 为对称正定矩阵或严格对角占优矩阵，并且很难在数学形式上给出充分必要条件）；本项目为了提高运行效率，不对输入的矩阵进行收敛条件的检测，而只在算法迭代完之后检查结果是否收敛；
-- 本项目支持同时运行一种或多种基于 CPU 或 GPU 的定常迭代算法或不定常迭代算法，但不可以同时运行定常迭代算法或不定常迭代算法；
-- 本项目的矩阵数据支持用户自己上传，同时前端界面支持用户上传执行文件来拓展算法。
+- This project only involves the iterative solution of linear equations, not the direct solution of linear equations.
+- This project only provides the program interface of the linear equation solver. It does not provide other operators in the LAPACK linear calculation library such as the least-square method, eigenvalue solver, and matrix factorization.
+- This project solves both dense linear equations and sparse linear equations. Only the program interface of the conjugate gradient method is provided for solving sparse linear equations.
+- All iterative algorithms have convergence conditions. The coefficient matrix A is usually required to be a symmetric positive definite matrix or strictly diagonally dominant matrix, and it is difficult to give sufficient and necessary conditions in mathematical form. In order to improve the operation efficiency, this project does not detect the convergence conditions of the input matrix, but only checks whether the results converge after the algorithm is iterated.
+- This project supports the simultaneous operation of one or more CPU or GPU based iterative or unsteady iterative algorithms, but it is not possible to run the same or iterative algorithm at the same time.
+- This project supports users to upload their own matrices, and also supports users to upload execution files to expand the algorithm.
 
 ## Use Case Analysis
 
@@ -57,12 +57,12 @@
     <tr>
         <td>
             <b>Description:</b><br> 
-            This use case allows users to initialize the linear solver, which  contains some parameters to be appointed. In this phase, users need to choose matrix files or upload a new one, select algorithms, set parameters, and press start button to start computation.
+            This use case allows users to initialize the linear solver, which  contains some parameters to be appointed. In this phase, users need to choose matrix files or upload a new one, select algorithms, set parameters, and click the start button to start computation.
         </td>
     </tr>
     <tr>
         <td>
-            <b>Pre-condition:</b> The user has entered the website.
+            <b>Pre-condition:</b><br> The user has entered the website.
         </td>
     </tr>
     <tr>
@@ -88,8 +88,197 @@
     </tr>
     <tr>
         <td>
-            <b>Post-condition:</b> The website submits form to the back-end. The background solver acquires enough information and starts computation.
+            <b>Post-condition:</b><br> The website submits form to the back-end. The background solver acquires enough information and starts computation.
         </td>
     </tr>
 </table>
 
+<table>
+    <caption style="text-align:left"><b>Tab 2.</b> View Results</caption>
+    <tr>
+        <td>
+            <b>Use Case 2: View Results</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC2
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case allows users to view the analysis results generated by the system, including a line chart showing the comparison between the efficiency of the selected algorithms at different matrix size, as well as a bar chart illustrating the number of iterations of the selected algorithms.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The background program has computed the results of the selected algorithms, and the corresponding data has been delivered to the front-end webpage.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The webpage obatains the statistical data auto-generated by the background program, including the time consumed for different algorithms at different matrix size and the number of iterations of different algorithms.</li>
+                <li>The webpage generates a line chart and a bar chart to display the statistical data as mentioned above.</li>
+                <li>The users can view the two charts at the left side of the website as soon as the calculation results come out.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If some of the selected algorithms cannot be iterated to convergence, some of the statistical data on the two charts will be missing correspondingly.</li>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 3.</b> Download Results Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 3: Download Results</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC3
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case allows users to download the results of the calculation which is the solution vector of the linear system. The results are written in the txt files, and each file corresponds to the solution of each algorithm.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br>  The background program has computed the results of the selected algorithms, and the results have been written in corresponding txt files.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The user finds a record he needs in the results table.</li>
+                <li>The user click the download button on the record as mentioned above.</li>
+                <li>The user selects the path to save the file in the pop-up window of the web page and fill in the filename ha wants to rename the file.</li>
+                <li>The user confirms the path and the filename, and click the confirm button to save the txt file.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If some of the selected algorithms cannot be iterated to convergence, the output file will be missing.</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 4.</b> Delete Results Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 4: Delete Results</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC4
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case allows users to delete the results of the calculation which has been saved by the user or is regarded as useless for the user.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br>  The background program has computed the results of the selected algorithms, and the results have been written in corresponding txt files.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>The user finds a record he wants to delete in the results table.</li>
+                <li>The user click the delete button on the record as mentioned above.</li>
+                <li>The record disappears in the results table</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 5.</b> Compute Results Use Case</caption>
+    <tr>
+        <td>
+            <b>Use Case 5: Compute Results</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC5
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> Background Program
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            This use case describes the flow of the backgrond program computing the solutions of the linear systems, including reading data, executing particular algorithms, and outputing the solutions of equations as well as the statistical results.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The user has set the algorithms and corresponding parameters, and has submitted the form.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Get the algorithms selected to be executed and the parameters set by users.</li>
+                <li>Include(Read Matrix Data)</li>
+                <li>Include(Execute Algorithms)</li>
+                <li>Include(Output Results)</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If </li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> 
+        </td>
+    </tr>
+</table>
