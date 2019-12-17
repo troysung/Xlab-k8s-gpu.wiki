@@ -1,7 +1,5 @@
 # Requirement Specification
 
-[TOC]
-
 ## Project Scope
 
 ### Background
@@ -37,7 +35,7 @@
 
 ## Use Case Analysis
 
-![UseCaseDiagram1](assets/UseCaseDiagram1.png)
+![UseCaseDiagram1](https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/UseCaseDiagram1.png)
 
 <table>
     <tr>
@@ -50,7 +48,7 @@
         <td><b>Actor:</b> User</td>
     </tr>
     <tr>
-        <td>
+        <td><b>Description:</b> This use case allows users to initialize the linear solver, which  contains some parameters to be appointed. In this phase, users need to upload matrix files</td>
     </tr>
 </table>
 
