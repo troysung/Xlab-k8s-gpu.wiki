@@ -40,16 +40,56 @@
 <table>
     <caption style="text-align:left"><b>Tab 1.</b> Initialize Solver Use Case</caption>
     <tr>
-        <td><b>Use case 1: Initialize Solver</b></td>
+        <td>
+            <b>Use Case 1: Initialize Solver</b>
+        </td>
     </tr>
     <tr>
-        <td><b>ID:</b> UC1</td>
+        <td>
+            <b>ID:</b> UC1
+        </td>
     </tr>
     <tr>
-        <td><b>Actor:</b> User</td>
+        <td>
+            <b>Actor:</b> User
+        </td>
     </tr>
     <tr>
-        <td><b>Description:</b> This use case allows users to initialize the linear solver, which  contains some parameters to be appointed. In this phase, users need to upload matrix files</td>
+        <td>
+            <b>Description:</b><br> 
+            This use case allows users to initialize the linear solver, which  contains some parameters to be appointed. In this phase, users need to choose matrix files or upload a new one, select algorithms, set parameters, and press start button to start computation.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b> The user has entered the website.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Include(Select Matrix Files)</li>
+                <li>Include(Select Algorithms)</li>
+                <li>Include(Set Parameters)</li>
+                <li>Include(Start Computation)</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the size of the matrix in the selected matrix file is inconsistent with that of the matrix in parameters settings, the system will throw an error and inform the user to reset the size parameter or to reselect the matrix file.</li>
+                <li>If there are no algorithms selected before the user presses the start button, the system will throw an error and inform the user to select at least one algorithm (either stationary iteraition or non-stationary iteration algorithm).</li>
+                <li>If the user does not fill in some of the parameter field before he presses the start button, the system will throw an error and inform the user to fill in the required field.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b> The website submits form to the back-end. The background solver acquires enough information and starts computation.
+        </td>
     </tr>
 </table>
 
