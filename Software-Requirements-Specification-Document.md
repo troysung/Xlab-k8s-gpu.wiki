@@ -38,6 +38,7 @@
 ![UseCaseDiagram1](https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/UseCaseDiagram1.png)
 
 <table>
+    <caption style="text-align:left"><b>Tab 1.</b> Initialize Solver Use Case</caption>
     <tr>
         <td><b>Use case 1: Initialize Solver</b></td>
     </tr>
