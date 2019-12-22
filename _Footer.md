@@ -1,4 +1,4 @@
-<img align="right" height="100" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/logo.png"/>
+<img align="right" height="100" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/logo.png"/>
 
 Submission for Software Engineering Course, Fall 2019.
 
