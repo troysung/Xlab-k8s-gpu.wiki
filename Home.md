@@ -1,4 +1,6 @@
-## Accelerative Algorithms of Large Linear Equations
+<img height="70" align="right" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/Sage_logo_new.png"/>
+
+# Sage Linear System Solver
 
 ### Software Specification
 
