@@ -1,6 +1,6 @@
 <img height="50" align="right" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/Sage_logo_new.png"/>
 
-# Sage Linear System Solver Documentation
+## Sage Linear System Solver Documentation
 
 ### Software Specification
 
