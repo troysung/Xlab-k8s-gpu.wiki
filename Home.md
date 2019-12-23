@@ -2,7 +2,7 @@
 
 ## Sage Linear System Solver Documentation
 
-### Software Specification
+### Software Requirements Engineering
 
 - [Software Engineering Project Management Oriented to Scientific Research](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research) (in Chinese)
 - [Software Requirements Specification Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
