@@ -1,11 +1,11 @@
 <img height="50" align="right" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/Sage_logo_new.png"/>
 
-# Sage Linear System Solver
+# Sage Linear System Solver Documentation
 
 ### Software Specification
 
 - [Software Engineering Project Management Oriented to Scientific Research](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Engineering-Project-Management-for-Scientific-Research) (in Chinese)
-- [Software Requirement Specification Documentation](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
+- [Software Requirement Specification Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
 
 ### Research on Project Feasibility
 
