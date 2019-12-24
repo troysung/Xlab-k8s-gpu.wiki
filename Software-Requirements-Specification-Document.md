@@ -340,6 +340,116 @@ This target users of this project, which is a sub-topic of a scientific research
 </table>
 
 <table>
+    <caption style="text-align:left"><b>Tab 7.</b> Select Matrix File</caption>
+    <tr>
+        <td>
+            <b>Use case 7: Select Matrix File</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC7
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Select an input matrix file in the directory presented by the system. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized. The input parameters like cpu/gpu and nums of executed methods have been chosen.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>View the folders presented by the system</li>
+                <li>Choose a matrix file, it is the matrix to be solved.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b>
+            <br>The matrix file is selected</br>
+        </td>
+    </tr>.
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 8.</b> Select Algorithms</caption>
+    <tr>
+        <td>
+            <b>Use case 8: Select Algorithms</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC8
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Choose a steady state iteration way from Jacobi(CPU/GPU), Gauss-Seidel, SOR or conjugate Gradient(CPU/GPU)
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Choose a tab from Steady Iteration and Conjugate Gradient</li>
+                    <ol type="a">
+                        <li>Steady Iteration :Variant 1a</li>
+                        <li>Conjugate Gradient:Variant 1b</li>
+                    </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the process of iteration doesn't end while the number of iterations exceeds the upper limit, we assume that Gauss-Seidel Iteration doesn't converge on these linear equations. The system will inform the user this non-convergent situation.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1a:</b><br>
+             <ol>
+                <li>Choose one or more methods from Jacobi(CPU/GPU), Gauss-Seidel and SOR</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Variant 1b:</b><br>
+             <ol>
+                <li>Choose one or more methods from CPU Conjugate Gradient and GPU Conjugate Gradient</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> The alogrithms are selected and waited to be executed.
+        </td>
+    </tr>
+</table>
+
+<table>
     <caption style="text-align:left"><b>Tab 9.</b> Set Parameters Use Case</caption>
     <tr>
         <td>
@@ -453,7 +563,7 @@ This target users of this project, which is a sub-topic of a scientific research
     </tr>
     <tr>
         <td>
-            <b>Actor:</b> User
+            <b>Actor:</b> Background Program
         </td>
     </tr>
     <tr>
@@ -500,7 +610,7 @@ This target users of this project, which is a sub-topic of a scientific research
     </tr>
     <tr>
         <td>
-            <b>ID:</b> UC12
+            <b>ID:</b> Background Program
         </td>
     </tr>
     <tr>
@@ -586,6 +696,114 @@ This target users of this project, which is a sub-topic of a scientific research
 </table>
 
 <table>
+    <caption style="text-align:left"><b>Tab 14.</b> Upload Matrix Files</caption>
+    <tr>
+        <td>
+            <b>Use case 14: Upload Matrix Files</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC14
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> User
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            The User upload a matrix file from local directory.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> The users can not find the matrix file in the directory presented by the system.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Choose the specific directory in the user's direcotry</li>
+                <li>View the matrix files</li>
+                <li>Choose the matrix file to upload.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the file doesn't meet the correct format(not .txt),the procedure will go wrong.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b>
+            <br> The maxtrix file is selected</br>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <caption style="text-align:left"><b>Tab 15.</b> Execute Gauss-Seidel Iteration Use Case</caption>
+    <tr>
+        <td>
+            <b>Use case 15: Execute Gauss-Seidel Iteration</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>ID:</b> UC15
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Actor:</b> Background Program
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Description:</b><br> 
+            Execute Gauss-Seidel Iteration until get results with specified precision.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Pre-condition:</b><br> Solver has been initialized. Coefficient matrix has been uploaded. All parameters have been set and met the requirements of Gauss-Seidel.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Flow of Events:</b><br>
+            <ol>
+                <li>Initialize the solution of linear equations before the first interation.</li>
+                <li>Initialize the value of current error.</li>
+                <li>Set the upper limit for the number of iterations.</li>
+                <li>Execute Gauss-Seidal Iteration until current error is less than pre-defined precision.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Exceptions:</b><br>
+            <ol>
+                <li>If the process of iteration doesn't end while the number of iterations exceeds the upper limit, we assume that Gauss-Seidel Iteration doesn't converge on these linear equations. The system will inform the user this non-convergent situation.</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <b>Post-condition:</b><br> Result with specified precision will be stored and waiting to be output.
+        </td>
+    </tr>
+</table>
+
+<table>
     <caption style="text-align:left"><b>Tab 16.</b> Execute SOR Iteration Use Case</caption>
     <tr>
         <td>
@@ -599,7 +817,7 @@ This target users of this project, which is a sub-topic of a scientific research
     </tr>
     <tr>
         <td>
-            <b>Actor:</b> User
+            <b>Actor:</b> Background Program
         </td>
     </tr>
     <tr>
@@ -653,7 +871,7 @@ This target users of this project, which is a sub-topic of a scientific research
     </tr>
     <tr>
         <td>
-            <b>Actor:</b> Web
+            <b>Actor:</b> Background Program
         </td>
     </tr>
     <tr>
@@ -727,7 +945,7 @@ This target users of this project, which is a sub-topic of a scientific research
     </tr>
     <tr>
         <td>
-            <b>Actor:</b> Web
+            <b>Actor:</b> Background Program
         </td>
     </tr>
     <tr>
