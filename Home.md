@@ -21,7 +21,7 @@
 ### Study on Solutions of Linear Systems
 
 - [Summary of Stationary Iterative Method Experiment](https://github.com/1751200/Xlab-k8s-gpu/wiki/Stationary-Iterative-Method-Report) (in Chinese)
-- [Summary of Non-stationary Iterative Method Experiment]() (in Chinese)
+- [Sparse Matrix Storage Technology and Conjugate Gradient Method Report](https://github.com/1751200/Xlab-k8s-gpu/wiki/Sparse-Matrix-Storage-Technology-and-Conjugate-Gradient-Method-Report) (in Chinese)
 
 ### Kubernetes Environment Configuration
 
