@@ -131,6 +131,8 @@ This system is designed to provide automation support for the process of solving
 
 ### 2.3 Systematic General Process
 
+![System Flow](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/SystemFlow.png)
+
 ## 3 Nonfunctional Requirements
 
 ### 3.1 Performance Requirements
@@ -163,7 +165,30 @@ The algorithms provided by our system must be scalable enough to handle both spa
 
 ### 4.1 Device
 
+A computer satisfies following software and hardware requirements:
+
+- at least one CUDA-capable GPU
+- NVIDIA Driver (version >= 410.48 for Linux x86_64 and version >=411.31 for  Windows x86_64)
+- CUDA Toolkit 10.0 and above
+- CPU Memory at least 1.0GB
+
 ### 4.2 Supporting Software
+
+- **Operating System**:
+
+  For solver program, it could be run on the following system
+
+  - Windows 10, Windows 8.1, Windows 7, Windows Server 2019, Windows Server 2016, Windows Server 2012 R2
+  - RHEL 8.1, RHEL 7.7, RHEL 6.10, CentOS 7.7, CentOS 6.10, Fedora 29, OpenSUSE, Leap 15.1, SLES 15.1, SLES 12.4, Ubuntu 18.04, Ubuntu 16.04
+
+- **IDE**: 
+
+  - Microsoft Visual Studio 2012 or higher version for solver program
+  - WebStorm and VS Code for font-end web and back-end
+
+- **Compiler**: NCVV (requires gcc and g++ on Linux, clang and clang++ on Mac OS X, and cl.exe on Windows)
+
+- **GPU Profiler**: nvprof
 
 ### 4.3 Interfaces
 
