@@ -20,7 +20,7 @@
 ### Solution of Equations
 
 - [Stationary Iteration](https://github.com/1751200/Xlab-k8s-gpu/wiki/Stationary-Iterative-Method-Report)
-- [Nonstationary Iteration]()
+- [Nonstationary Iteration](https://github.com/1751200/Xlab-k8s-gpu/wiki/Sparse-Matrix-Storage-Technology-and-Conjugate-Gradient-Method-Report)
 
 ### K8s Environment Config
 
