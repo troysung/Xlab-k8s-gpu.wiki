@@ -8,6 +8,11 @@
 - [Software Requirements Specification Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
 - [Software Requirements Analysis Specification Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Analysis-Specification-Document)
 
+### Architectural Design and Detailed Design
+
+- [Architectural Design Document]()
+- [Detailed Design Document]()
+
 ### Research on Project Feasibility
 
 - [Research on Parallel Matrix Multiplication Algorithm Based on CUDA](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication) (in Chinese)
