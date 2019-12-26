@@ -8,6 +8,11 @@
 - [Requirement Specification](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Specification-Document)
 - [Requirement Analysis](https://github.com/1751200/Xlab-k8s-gpu/wiki/Software-Requirements-Analysis-Specification-Document)
 
+### Design
+
+- [Architectural Design]()
+- [Detailed Design]()
+
 ### Project Feasibility
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
 - [Multi-GPU Report](https://github.com/1751200/Xlab-k8s-gpu/wiki/CUDA-Multi-GPU-Parallel-Computing-Report)
