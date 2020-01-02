@@ -10,7 +10,7 @@
 
 ### Design
 
-- [Architectural Design]()
+- [High-level Design](https://github.com/1751200/Xlab-k8s-gpu/wiki/High-level-Design)
 - [Detailed Design]()
 
 ### Project Feasibility
