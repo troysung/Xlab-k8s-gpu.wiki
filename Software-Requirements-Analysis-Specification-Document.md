@@ -21,8 +21,12 @@
     - [1.5 Reference](#15-reference)
   - [2 Functional Requirements](#2-functional-requirements)
     - [2.1 System Scope](#21-system-scope)
-    - [2.2 System Architecture](#22-system-architecture)
-    - [2.3 Systematic General Process](#23-systematic-general-process)
+    - [2.2 Systematic General Process](#22-systematic-general-process)
+    - [2.3 Requirements Analysis](#23-requirements-analysis)
+      - [2.3.1 Functional Modeling](#231-functional-modeling)
+        - [Activity Diagram of Starting Computation Use Case](#activity-diagram-of-starting-computation-use-case)
+      - [2.3.2 Data Modeling](#232-data-modeling)
+      - [2.3.3 Behavioral Modeling](#233-behavioral-modeling)
   - [3 Nonfunctional Requirements](#3-nonfunctional-requirements)
     - [3.1 Performance Requirements](#31-performance-requirements)
     - [3.2 Precision Requirements](#32-precision-requirements)
@@ -31,8 +35,7 @@
   - [4 Operating Environment Regulations](#4-operating-environment-regulations)
     - [4.1 Device](#41-device)
     - [4.2 Supporting Software](#42-supporting-software)
-    - [4.3 Interfaces](#43-interfaces)
-    - [4.4 Control](#44-control)
+    - [4.3 Control](#43-control)
 
 ## 1 Preamble
 
@@ -127,11 +130,79 @@ The software system is called Sage Linear System Solver or SLSS. It is produced 
 
 This system is designed to provide automation support for the process of solving all kinds of linear systems which can be uploaded by the users. As long as the uploaded matrices can meet certain constraints (Say they are symmetric positive definite matrices, or strictly diagonally dominant matrices), the system can output the solution vector when the result is convergent. This system provides four different algorithms (both stationary iterative methods and non-stationary iterative methods) and up to more than ten calculation interfaces to solve linear equations. Users can select one or several algorithms at one time, in order to compare the efficiency of different algorithms or the efficiency of CPU execution and GPU execution. Users can also view the analysis of different methods in the form of line charts and bar charts, including how much time it takes respectively and how many iterations it takes to make it  convergent. In addition, users can download the solution vectors for further computation. 
 
-### 2.2 System Architecture
-
-### 2.3 Systematic General Process
+### 2.2 Systematic General Process
 
 ![System Flow](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/SystemFlow.png)
+
+### 2.3 Requirements Analysis
+
+#### 2.3.1 Functional Modeling
+
+**Activity Diagram of Initializing Solver Use Case**
+
+<img width="350" src="assets/InitializeSolverAD.png">
+
+**Activity Diagram of Viewing Results Use Case**
+
+![ViewResultsAD](assets/ViewResultsAD.png)
+
+**Activity Diagram of Downloading Results Use Case**
+
+![DownloadResultsAD](assets/DownloadResultsAD.png)
+
+**Activity Diagram of Deleting Results Parameters Use Case**
+
+<img width="400" src="assets/DeleteResultsAD.png">
+
+**Activity Diagram of Computing Results Use Case**
+
+![ComputeResultsAD](assets/ComputeResultsAD.png)
+
+**Activity Diagram of Analyzing Results Use Case**
+
+<img width="400" src="assets/AnalyseResultsAD.png">
+
+**Activity Diagram of Selecting Matrix Files Use Case**
+
+**Activity Diagram of Selecting Algorithms Use Case**
+
+**Activity Diagram of Setting Parameters Use Case**
+
+<img width="300" src="assets/SetParametersAD.png">
+
+##### **Activity Diagram of Starting Computation Use Case**
+
+![StartComputationAD](assets/StartComputationAD.png)
+
+**Activity Diagram of Reading Matrix Data Use Case**
+
+<img width="300" src="assets/ReadMatrixDataAD.png">
+
+**Activity Diagram of Executing Algorithms Use Case**
+
+<img width="350" src="assets/ExecuteAlgorithmsAD.png">
+
+**Activity Diagram of Outputting Results Use Case**
+
+![OutputResultAD](assets/OutputResultAD.png)
+
+**Activity Diagram of Uploading Matrix Files Use Case**
+
+**Activity Diagram of Executing Gauss-Seidel Iteration Use Case**
+
+**Activity Diagram of Executing SOR Iteration Use Case**
+
+<img width="350" src="assets/ExecuteSORIterationAD.png">
+
+**Activity Diagram of Executing Jacobi Iteration Use Case**
+
+<img width="350" src="assets/JacobiIterationAD.png">
+
+**Activity Diagram of Executing Conjugate Gradient Iteration Use Case**
+
+#### 2.3.2 Data Modeling
+
+#### 2.3.3 Behavioral Modeling
 
 ## 3 Nonfunctional Requirements
 
