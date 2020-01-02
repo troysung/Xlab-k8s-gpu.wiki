@@ -24,7 +24,6 @@
     - [2.2 Systematic General Process](#22-systematic-general-process)
     - [2.3 Requirements Analysis](#23-requirements-analysis)
       - [2.3.1 Functional Modeling](#231-functional-modeling)
-        - [Activity Diagram of Starting Computation Use Case](#activity-diagram-of-starting-computation-use-case)
       - [2.3.2 Data Modeling](#232-data-modeling)
       - [2.3.3 Behavioral Modeling](#233-behavioral-modeling)
   - [3 Nonfunctional Requirements](#3-nonfunctional-requirements)
@@ -140,27 +139,27 @@ This system is designed to provide automation support for the process of solving
 
 **Activity Diagram of Initializing Solver Use Case**
 
-<img width="350" src="assets/InitializeSolverAD.png">
+<img width="350" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/InitializeSolverAD.png">
 
 **Activity Diagram of Viewing Results Use Case**
 
-![ViewResultsAD](assets/ViewResultsAD.png)
+![ViewResultsAD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/ViewResultsAD.png)
 
 **Activity Diagram of Downloading Results Use Case**
 
-![DownloadResultsAD](assets/DownloadResultsAD.png)
+![DownloadResultsAD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/DownloadResultsAD.png)
 
 **Activity Diagram of Deleting Results Parameters Use Case**
 
-<img width="400" src="assets/DeleteResultsAD.png">
+<img width="400" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/DeleteResultsAD.png">
 
 **Activity Diagram of Computing Results Use Case**
 
-![ComputeResultsAD](assets/ComputeResultsAD.png)
+![ComputeResultsAD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/ComputeResultsAD.png)
 
 **Activity Diagram of Analyzing Results Use Case**
 
-<img width="400" src="assets/AnalyseResultsAD.png">
+<img width="400" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/AnalyseResultsAD.png">
 
 **Activity Diagram of Selecting Matrix Files Use Case**
 
@@ -168,23 +167,23 @@ This system is designed to provide automation support for the process of solving
 
 **Activity Diagram of Setting Parameters Use Case**
 
-<img width="300" src="assets/SetParametersAD.png">
+<img width="300" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/SetParametersAD.png">
 
 ##### **Activity Diagram of Starting Computation Use Case**
 
-![StartComputationAD](assets/StartComputationAD.png)
+![StartComputationAD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/StartComputationAD.png)
 
 **Activity Diagram of Reading Matrix Data Use Case**
 
-<img width="300" src="assets/ReadMatrixDataAD.png">
+<img width="300" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/ReadMatrixDataAD.png">
 
 **Activity Diagram of Executing Algorithms Use Case**
 
-<img width="350" src="assets/ExecuteAlgorithmsAD.png">
+<img width="350" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/ExecuteAlgorithmsAD.png">
 
 **Activity Diagram of Outputting Results Use Case**
 
-![OutputResultAD](assets/OutputResultAD.png)
+![OutputResultAD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/OutputResultAD.png)
 
 **Activity Diagram of Uploading Matrix Files Use Case**
 
@@ -192,11 +191,11 @@ This system is designed to provide automation support for the process of solving
 
 **Activity Diagram of Executing SOR Iteration Use Case**
 
-<img width="350" src="assets/ExecuteSORIterationAD.png">
+<img width="350" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/ExecuteSORIterationAD.png">
 
 **Activity Diagram of Executing Jacobi Iteration Use Case**
 
-<img width="350" src="assets/JacobiIterationAD.png">
+<img width="350" src="https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/JacobiIterationAD.png">
 
 **Activity Diagram of Executing Conjugate Gradient Iteration Use Case**
 
