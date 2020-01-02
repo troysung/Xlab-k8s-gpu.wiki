@@ -201,7 +201,19 @@ This system is designed to provide automation support for the process of solving
 
 #### 2.3.2 Data Modeling
 
+The following diagram is the analysis class diagram.
+
+![AnalysisClassDiagram](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/AnalysisClassDiagram.png)
+
 #### 2.3.3 Behavioral Modeling
+
+The following diagram describes the migration of the entire systems' states.
+
+![SystemSD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/SystemSD.png)
+
+The following diagram illustrates the migration of the states of the solver class.
+
+![SolverSD](https://raw.githubusercontent.com/1751200/Xlab-k8s-gpu/master/images/SolverSD.png)
 
 ## 3 Nonfunctional Requirements
 
