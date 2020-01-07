@@ -11,7 +11,7 @@
 ### Architectural Design and Detailed Design
 
 - [High-level Design Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/High-level-Design)
-- [Detailed Design Document]()
+- [Detailed Design Document](https://github.com/1751200/Xlab-k8s-gpu/wiki/Detailed-Design-Document)
 
 ### Research on Project Feasibility
 
