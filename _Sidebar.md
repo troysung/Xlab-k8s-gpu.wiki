@@ -11,7 +11,7 @@
 ### Design
 
 - [High-level Design](https://github.com/1751200/Xlab-k8s-gpu/wiki/High-level-Design)
-- [Detailed Design]()
+- [Detailed Design](https://github.com/1751200/Xlab-k8s-gpu/wiki/Detailed-Design-Document)
 
 ### Project Feasibility
 - [Tiled Matrix Multiplication](https://github.com/1751200/Xlab-k8s-gpu/wiki/Tiled-Matrix-Multiplication)
