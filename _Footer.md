@@ -1,8 +1,8 @@
 <img align="right" height="100" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/logo.png"/>
 
-Submission for Software Engineering Course, Fall 2019.
+Software Engineering, Fall 2019 & Software Test, Spring 2020.
 
-It is a collaborative, interdisciplinary project drawing on expertise from School of Software Engineering & College of Civil Engineering, Tongji University.
+It is a collaborative and interdisciplinary project drawing on expertise from School of Software Engineering & College of Civil Engineering, Tongji University.
 
 <img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/ruanyuan.png" />
 <img width="150" align="left" src="https://github.com/1751200/Xlab-k8s-gpu/blob/master/images/tumu.png"/>
